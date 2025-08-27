@@ -1,0 +1,19 @@
+# Comandos para subir o projeto no GitHub
+
+# 1. Inicializar repositório Git
+git init
+
+# 2. Adicionar remote origin
+git remote add origin https://github.com/d1g4odev/ciclo-de-vida.git
+
+# 3. Adicionar todos os arquivos
+git add .
+
+# 4. Fazer primeiro commit
+git commit -m "Initial commit: Android projeto ciclo de vida"
+
+# 5. Definir branch principal
+git branch -M main
+
+# 6. Fazer push para GitHub
+git push -u origin main

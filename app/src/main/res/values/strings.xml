@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ciclo de Vida</string>
+    <string name="main_activity_title">MainActivity</string>
+    <string name="second_activity_title">SecondActivity</string>
+    <string name="navigate_button">Ir para Segunda Tela</string>
+    <string name="back_button">Voltar para MainActivity</string>
+    <string name="main_activity_info">Esta é a MainActivity\n\nObserve o Logcat para ver os métodos de ciclo de vida sendo chamados!</string>
+    <string name="second_activity_info">Esta é a SecondActivity\n\nContinue observando o Logcat para ver os métodos de ciclo de vida!</string>
+</resources>
